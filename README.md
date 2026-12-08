@@ -6,7 +6,7 @@
 > 
 > Each entry answers two questions: what problem it solves (and who it's for), and how to make money with it.
 > 
-> Star counts verified via GitHub API on 2026-11-25. Continuously updated.
+> Star counts verified via GitHub API on 2026-12-08. Continuously updated.
 
 ## 条目
 
@@ -21,7 +21,7 @@
 
 **怎么用它搞钱**：UGC 广告代投 / 带货——给品牌接 UGC 风格广告片代制按条收费，或给自己带货矩阵批量出广告素材。
 
-**来源**：[cliprise/awesome-ai-ugc-video-prompts](https://github.com/cliprise/awesome-ai-ugc-video-prompts) · ⭐56 · 更新于 2026-04-28
+**来源**：[cliprise/awesome-ai-ugc-video-prompts](https://github.com/cliprise/awesome-ai-ugc-video-prompts) · ⭐58 · 更新于 2026-12-01
 
 ### 100 个短视频钩子公式（rediumvex/viral-hooks-skill）
 
@@ -34,7 +34,7 @@
 
 **怎么用它搞钱**：短视频钩子代写/代运营服务；给客户账号批量优化旧视频开头，按条收费。
 
-**来源**：[rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill) · ⭐147 · 更新于 2026-05-05
+**来源**：[rediumvex/viral-hooks-skill](https://github.com/rediumvex/viral-hooks-skill) · ⭐168 · 更新于 2026-12-07
 
 ### AI 短视频脚本生成 Skill（FeiFei-AIDev/ai-script-generation-skill）
 
@@ -47,7 +47,7 @@
 
 **怎么用它搞钱**：AI 教程号矩阵起号（脚本成本降到零）；接 AI 工具商单，按视频收费。
 
-**来源**：[FeiFei-AIDev/ai-script-generation-skill](https://github.com/FeiFei-AIDev/ai-script-generation-skill) · ⭐59 · 更新于 2026-06-25
+**来源**：[FeiFei-AIDev/ai-script-generation-skill](https://github.com/FeiFei-AIDev/ai-script-generation-skill) · ⭐60 · 更新于 2026-12-03
 
 ### 爆款视频逆向工程（yanlinyi101/Video-Script-Reverse-Engineering-Pro）
 
@@ -204,7 +204,7 @@
 
 **怎么用它搞钱**：文案代写/优化服务——用这套"感受+最简说法+33 信号清洗"流程给客户重写标题和产品页，按页/按条收费；自己带货时先过一遍清洗再投放。
 
-**来源**：[mikiarlo3/ai-copywriter](https://github.com/mikiarlo3/ai-copywriter) · ⭐1195 · MIT · 更新于 2026-08-01
+**来源**：[mikiarlo3/ai-copywriter](https://github.com/mikiarlo3/ai-copywriter) · ⭐1204 · MIT · 更新于 2026-12-07
 
 ### 电商视觉文案 SOP：证据账本＋单图单决策（feichanggege/ecommerce-visual-copywriting-skill）
 
@@ -217,7 +217,7 @@
 
 **怎么用它搞钱**：详情页/主图视觉文案代制——按"证据账本+逐图执行卡"流程接单，按套收费；自己开店时一套 SOP 批量出合规主图。
 
-**来源**：[feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) · ⭐1444 · MIT · 更新于 2026-10-30
+**来源**：[feichanggege/ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) · ⭐1674 · MIT · 更新于 2026-12-07
 
 ### 《爆款文案》方法蒸馏：14 个销售文案 Skill（kangarooking/viral-copywriting-skill）
 
@@ -230,7 +230,7 @@
 
 **怎么用它搞钱**：销售文案诊断+重写服务——按四步漏斗定位断点、逐段重写，按篇/按月收费；自己带货时先诊断再投放。
 
-**来源**：[kangarooking/viral-copywriting-skill](https://github.com/kangarooking/viral-copywriting-skill) · ⭐94 · MIT · 更新于 2026-05-02
+**来源**：[kangarooking/viral-copywriting-skill](https://github.com/kangarooking/viral-copywriting-skill) · ⭐97 · MIT · 更新于 2026-12-02
 
 ### 直复式文案 5 件套：写、审、合规一条链（robpalmer99/claude-code-copywriting-skills）
 
@@ -243,7 +243,7 @@
 
 **怎么用它搞钱**：广告文案全链路代制+合规审计——广告、桥页、销售页、审稿打包收费；自己投放时先过合规关再加预算。
 
-**来源**：[robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) · ⭐58 · 暂无 LICENSE，已注明 · 更新于 2026-11-10
+**来源**：[robpalmer99/claude-code-copywriting-skills](https://github.com/robpalmer99/claude-code-copywriting-skills) · ⭐62 · 暂无 LICENSE，已注明 · 更新于 2026-12-02
 
 ### DTC 文案 44 件套：RMBC 方法＋5 道质量门（coleschaffer/dtc-copywriting-skills）
 
@@ -256,7 +256,7 @@
 
 **怎么用它搞钱**：DTC 文案代写——按 RMBC+质量门流程给品牌出钩子库和促销邮件，按批收费；自己跑店时用质量门自查再投放。
 
-**来源**：[coleschaffer/dtc-copywriting-skills](https://github.com/coleschaffer/dtc-copywriting-skills) · ⭐31 · MIT · 更新于 2026-04-13
+**来源**：[coleschaffer/dtc-copywriting-skills](https://github.com/coleschaffer/dtc-copywriting-skills) · ⭐34 · MIT · 更新于 2026-12-06
 
 ### 短视频脚本生成 Skill：主题→可拍脚本一条线（ShortVideo-AI/short-video-script-skill）
 
@@ -269,7 +269,7 @@
 
 **怎么用它搞钱**：知识类短视频代制——按"主题→脚本→分镜→发布文案"一条线批量出稿，按条收费；自己起号时把选题转脚本的成本降到零。
 
-**来源**：[ShortVideo-AI/short-video-script-skill](https://github.com/ShortVideo-AI/short-video-script-skill) · ⭐51 · 暂无 LICENSE，已注明 · 更新于 2026-07-05
+**来源**：[ShortVideo-AI/short-video-script-skill](https://github.com/ShortVideo-AI/short-video-script-skill) · ⭐53 · 暂无 LICENSE，已注明 · 更新于 2026-12-03
 
 ### 理科浪漫：感性命题套数学模型（@KOF97AI）
 
@@ -823,7 +823,7 @@
 
 **怎么用它搞钱**：内容代运营——用这套插件给客户批量出营销内容，按月收费；自己做 SaaS 时内容成本降到零。
 
-**来源**：[muratcankoylan/ralph-wiggum-marketer](https://github.com/muratcankoylan/ralph-wiggum-marketer) · ⭐781 · 暂无 LICENSE，已注明 · 更新于 2026-04-09（star 与更新时间均为当日 GitHub API 实测，README 已读）
+**来源**：[muratcankoylan/ralph-wiggum-marketer](https://github.com/muratcankoylan/ralph-wiggum-marketer) · ⭐782 · 暂无 LICENSE，已注明 · 更新于 2026-12-08（star 与更新时间均为当日 GitHub API 实测，README 已读）
 
 ### ChatGPT 闲鱼全能运营：选品＋文案＋砍价话术三段提示词（@shayu788）
 
@@ -971,6 +971,58 @@
 
 **来源**：[@WebThreeGo 原帖](https://x.com/WebThreeGo/status/2125573631254385108) · 2026-11-25 20:53 发布（北京时间，经 fxtwitter API 核验；数据为 Shown Media 团队 @MitcheIl 的统计，转述自原帖）
 
+### 一句话出成品 Short：脚本→配音→字幕→发布包全自动（wj-sidiss/otopilot）
+
+**核心提炼**
+- 解决什么问题：想做 YouTube Shorts，但写脚本、找图、配音、剪辑、字幕、封面全链路太碎——给一个主题，一次出成品 MP4＋SRT 字幕＋封面＋YouTube 发布包（标题/描述/章节/引用），免费路径全程本地跑、不用注册、不用 key。
+- 核心用法（3 步）：1) 主题＋标题（可附参考文本）进本地面板，脚本可让 AI 写、可自己贴，确认后才往下走；2) 自动找 CC0 图（Wikimedia/Openverse/NASA/各大博物馆）→配音（Edge 免费语音或本地 Piper）→ffmpeg 成片；3) 交给 Claude Code/Codex 当 Agent 用，一句话出片，也能做带角色对话的系列短片和 AI 网红工作室。
+- 什么时候用 / 常见坑：做知识/纪录片/广告类 Shorts、批量起号时；坑：README 详细章节为土耳其语（界面 15 种语言、Agent 可翻译）；付费步骤（AI 写脚本）需 Claude 或 vidIQ key，否则自己写脚本贴进去；Edge 语音非官方、可能失效，有系统语音兜底。
+
+**适用场景**：做 Shorts/Reels/TikTok 知识号、广告片、系列短剧，想一句话出成片的创作者和代运营。
+
+**怎么用它搞钱**：一句话批量出 Shorts 起号接广告；或接"主题→成片"代制单，按条收费。
+
+**来源**：[wj-sidiss/otopilot](https://github.com/wj-sidiss/otopilot) · ⭐266 · MIT · 更新于 2026-12-07
+
+### 灵剪：一句话出片，但每一关都能审（dososo/blcaptain-lingjian-video）
+
+**核心提炼**
+- 解决什么问题：AI 视频"一句话出片"是黑箱——第三个镜头不对，只能整条重抽碰运气。灵剪一句话进，脚本/分镜/配音/画面/配乐/字幕/音效全自动往下走，但每一关都停下来把候选摆出来，确认后才继续。
+- 核心用法（3 步）：1) 一句话进，蓝图先行（整片能量曲线＋视觉母题＋每一关的产物与门禁）；2) 每关在本地导演控制台逐镜审候选——脚本关同一主题三版脚本三种讲法、配音关音色真合成试听、逐镜点头才进渲染；3) 审批签名绑定产物内容，内容一改批准自动失效，全程可审计复核。
+- 什么时候用 / 常见坑：做中文短视频成片、想逐关把控质量时；坑：作者明言只保证流程可复跑、每一关可审计，不承诺成片质量或"爆款"；LICENSE 文件为 Apache-2.0 简短声明（SPDX 标识齐全），GitHub API 未识别，已注明。
+
+**适用场景**：做中文短视频、品牌片、口播号，对成片质量逐镜有要求的创作者和团队。
+
+**怎么用它搞钱**：用逐关可审的流程接商单成片（质量可控、返工成本低）；或把"一句话→可审成片"做成代运营服务。
+
+**来源**：[dososo/blcaptain-lingjian-video](https://github.com/dososo/blcaptain-lingjian-video) · ⭐257 · LICENSE 为 Apache-2.0 简短声明（GitHub API 未识别，已注明） · 更新于 2026-12-05
+
+### 搜最新游记再写 vlog 脚本：Metaphor＋OpenAI 自动成稿（nidepapa/video-director）
+
+**核心提炼**
+- 解决什么问题：旅行 vlog 脚本凭空写容易过时失真——先拿地点去搜近 3 个月旅游博客，再按真实游记生成 3 场景口播脚本。
+- 核心用法（3 步）：1) `python3 app.py <地名>`；2) GPT-3.5 把自然语言转成 Metaphor 检索词，取近 90 天相关博客内容；3) 按首篇博客生成带场景的格式化脚本。
+- 什么时候用 / 常见坑：旅行 vlog、城市探店脚本起草时；坑：demo 级小工具（只用首篇博客、GPT-3.5 时代写法），需自备 Metaphor 与 OpenAI key；暂无 LICENSE。
+
+**适用场景**：做旅行 vlog、城市探店、景点讲解号的创作者。
+
+**怎么用它搞钱**：旅行脚本批量代写（先搜最新游记再成稿，比凭空写可信）；或接旅行号代运营脚本单。
+
+**来源**：[nidepapa/video-director](https://github.com/nidepapa/video-director) · ⭐29 · 暂无 LICENSE，已注明 · 更新于 2026-12-07
+
+### 本地 DeepSeek 写短视频脚本：标题/脚本/分镜一次出齐（handsomejustin/ai-video-script-generator）
+
+**核心提炼**
+- 解决什么问题：短视频脚本每次现想、没有沉淀——本地大模型一次生成标题＋脚本＋分镜，方案进 MySQL 结构化存着，双栏界面随时翻旧稿复用。
+- 核心用法（3 步）：1) Ollama 拉 DeepSeek-R1 32B 本地跑（或改 OpenAI 兼容 API）；2) Flask 界面输主题，出标题/脚本/分镜；3) 方案入库，双栏浏览历史、挑着改。
+- 什么时候用 / 常见坑：批量出脚本、团队共用脚本库时；坑：需 RTX 4090 24G 级显卡跑 32B 本地模型，MySQL 8.0＋Python 3.11 环境。
+
+**适用场景**：批量做短视频脚本、想本地沉淀脚本库的创作者和内容团队。
+
+**怎么用它搞钱**：脚本批量代写（本地模型零边际成本）；或给客户搭私有脚本库，按项目收费。
+
+**来源**：[handsomejustin/ai-video-script-generator](https://github.com/handsomejustin/ai-video-script-generator) · ⭐22 · MIT · 更新于 2026-10-16
+
 ## 收录标准
 
 - 来源：X 博主实战分享（原帖 / 评论区 / 引用链）及 GitHub 高星项目
@@ -1000,6 +1052,8 @@
 发现好的文案 prompt / skill，欢迎提 Issue 或 PR（格式见 CONTRIBUTING.md）。
 
 ## 更新日志
+
+- 2026-12-08：早档新增 4 个 GitHub 项目（wj-sidiss/otopilot 266★ MIT——一句话出成品 Short：脚本→CC0 图片→配音→字幕→缩略图＋YouTube 发布包，本地运行、无需 key，15 语言 UI，配 Claude Code/Codex 用，README 详细章节为土耳其语；dososo/blcaptain-lingjian-video 257★——一句话生成发布级中文短视频，脚本/分镜/配音/画面/配乐/字幕/音效全自动但逐关可审（脚本关三版脚本三种讲法），LICENSE 文件为 Apache-2.0 简短声明（SPDX 标识齐全），GitHub API 未识别已注明；nidepapa/video-director 29★ 暂无 LICENSE——Metaphor＋OpenAI 自动生成 vlog 脚本（搜近 3 个月旅游博客→按首篇生成 3 场景脚本），demo 级已注明；handsomejustin/ai-video-script-generator 22★ MIT——Ollama＋DeepSeek-R1 32B 本地短视频脚本生成系统，标题/脚本/分镜＋MySQL 结构化存储＋双栏浏览，需 RTX 4090 24G 级显卡；4 仓 README 均已读，star 与更新时间均为当日 GitHub API 实测）；X 侧 0 条——X 站内搜索被真人验证拦截（打开即重定向至 x.com/account/access，需手机扫码，按红线立即停手，未刷新/绕过/扫码/互动；12-04 午档以来第 6 次同状，12-06 午/晚档曾恢复）；补救：fxtwitter API 补查 20 位作者时间线未果——用户端点只返回资料 JSON、无推文时间线字段，10 位作者（@billzackfo、@shanyanggm、@championtoma、@asaio87、@DILLY_REZA、@CoinCrase、@szmolio、@WebThreeGo、@ysy56225685、@VivienneAI0120）仅有用户资料、10 位（@Bengz168、@thetiktokwiz、@XuShifu100、@turrbosuzie、@itsjamiehudson、@Oliviaagugc、@kun70706、@shayu788、@changliuandlina、@Jeffar_AI）404 User not found；Google 搜索补查仅得 haowenji 一篇相关文章（@Bengz168 11 月 30 日带货推文 5 步法），其 X 原帖 status 2127712887858962432 在 fxtwitter 查无此人、无法核验正文与时间戳，且原帖为付费 Skill（¥29.90）推广，按规则不收；11-25 21:17 之后的新帖仍未搜集，留待午档/晚档在验证恢复后补查；文档关键词 `copywriting ai` / `video script writing` 本轮仍全 ≤3★，补充关键词 `copywriting skill` / `ai copywriter` / `ugc script` / `short video script` / `video script generator` / `ad copy generator` 命中上述 4 个；暂缓：zhuzhuxia988/tiktok-ugc-script-generator 14★ 未达 20★ 线、joeseesun/qiaomu-book-script 24★ 仍暂缓（读书号品牌开场过专，10-30 已暂缓）、xintu1314/lead-gen-video-script 13★ 未达线；10 个 GitHub 老条目 star 经 API 刷新（ai-copywriter 1195→1204、ecommerce-visual-copywriting-skill 1444→1674、viral-copywriting-skill 94→97、claude-code-copywriting-skills 58→62、dtc-copywriting-skills 31→34、short-video-script-skill 51→53、awesome-ai-ugc-video-prompts 56→58、viral-hooks-skill 147→168、ai-script-generation-skill 59→60、ralph-wiggum-marketer 781→782，Video-Script-Reverse-Engineering-Pro 36★ 不变）；覆盖至约 09:10，之后新帖不在本次范围；共 77 条
 
 - 2026-11-25：晚档新增 7 条 X 干货（@billzackfo 北欧/波兰名字圣诞球商品文案规则——截单因店而异按自己产能重写日期（瑞典 12 月 10 日/芬兰 12 月 7 日/Sytt4Dig 与 M Event 12 月 11 日/Eco Decor 12 月 16 日均为别人日期）、优先欧盟本地 PLA/木头/塑料球、玻璃只做本地履约或防碎包装、瑞典语/芬兰语/波兰语下单页测关键词、个性化通常不可退＋核对拼写＋玻璃非玩具＋不用版权卡通形象，Article 全文已读；@championtoma AI 带货脚本工作流 0–5 步——先拆爆款结构成表、卖点卡钉死卖给谁/解决什么/凭什么买、一个结构出三个钩子（痛点提问/使用前后对比/直接给结果）、台词过口语关、评论区问题回填下一批、每批留成绩单，AI 拆结构批量写稿、人负责选对象/核卖点/拍板推哪条；@kun70706 销售文案智能体改提示词先回归——老陈六周 911 次对话/532 次转人工/账单 110 美元，改一行指令后智能体主动给了没批过的优惠，改提示词前先拿旧对话重跑验证通过才上线；@CoinCrase 9 秒 UGC 视频拆解——Gratitude Plus 369K 播放，问题钩子"我们朋友之间怎么变得比以往更亲密了？"＋3 步录屏＋一句话答案，卖友谊结果不是卖 App、结构可循环二刷、像原生内容、App 自己做演示，可复制公式附记账/健身/学习三类换品示例，月入 10 万美元等数字为作者说法，文末附私信"UGC"引流钩子；@asaio87 Sugarman 病毒推文提示词——滑梯效应＋开头 2–3 行钩子＋好奇心种子＋故事与证据＋自提异议＋卖结果、结尾给 CTA＋行动理由，格式一行一个点子、1/ 2/ 3/ 编号、不用 hashtag/emoji/em dash、禁企业腔，作者称 50 多个账号在用、会大量编辑只取基础；@Bengz168 AI 商品文案准确性核查三步——先核实物事实和边界、再让 AI 起结构、逐句对照说明材料删兑现不了的承诺；@WebThreeGo 100 条 AI 产品发布视频数据结论——Shown Media @MitcheIl 统计总播放 9.41 亿，89 条播放超粉丝数、1 万粉以下平均 242 倍、Tavus 4.4 万粉 2130 万播放、时长中位数 66 秒不关键、"Introducing"开头平均 1.9 倍，33 条破千万里 20 条来自百万粉账号；7 帖正文与时间戳均经 fxtwitter API 逐条核验，15:34／16:00／18:30／20:16／20:42／20:45／20:53 北京，@billzackfo Article 全文经 live browser 直读；浏览器报告偏差已按 API 原文纠正（@championtoma 步骤顺序与第 2 步内容、@asaio87 结尾 CTA 规则）；15 组关键词×Latest＋18 位作者时间线抽查，登录态正常、全程只读无互动、未遇真人验证；去重／排除：@victorhan2012 口播稿去 AI 味三步法附 GPT Plus 充值 ref 链接未收、@loi_jinli 观点长文、@a10025250 小红书 7 步起号步骤笼统、@wyjs2017 纯工具介绍、@Ray_0194 两条单句观点、@DILLY_REZA 马来语水龙头广告示例、@billzackfo 调光太阳镜串联回复为空、@Ng 闲鱼代写轶事、@Elvis 闲鱼博主清单均无实质方法未收；@Tanghulu188 夏木小红书装修资料拆解 21:04 与 @Bengz168 展墙文案 21:16 两帖过截点供下一档参考；GitHub 侧本档不做（按文档规则一天一次、早档已做）；覆盖至约 21:17，之后新帖不在本次范围；共 73 条
 
